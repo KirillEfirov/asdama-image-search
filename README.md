@@ -3,7 +3,7 @@
 Upload a photo of an ASDAMA toy and find out whether it is in a catalog of 115
 products from Wildberries.
 
-![Search result: a customer photo next to the catalog photo it was matched to](docs/screenshot.png)
+![Search result: a customer photo next to the catalog photo it was matched to](docs/search-example.png)
 
 *The search photo (left) comes from a customer review. It is not in the catalog:
 the toy is matched to a different picture, the shop photo on the right.*
