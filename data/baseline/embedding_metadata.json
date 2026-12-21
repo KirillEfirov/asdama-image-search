@@ -1,0 +1,698 @@
+{
+  "model": "dinov2_vits14",
+  "embedding_dimension": 384,
+  "embedding_count": 115,
+  "products_count": 115,
+  "items": [
+    {
+      "article": "1215798991",
+      "title": "meccha chameleon игрушка поза согнувшись ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215798991/detail.aspx",
+      "image": "catalog_images/1215798991.webp"
+    },
+    {
+      "article": "978280835",
+      "title": "Фигурка Зимний Хазмат из игры Раст RUST ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/978280835/detail.aspx",
+      "image": "catalog_images/978280835.webp"
+    },
+    {
+      "article": "1215802867",
+      "title": "meccha chameleon игрушка поза стоя ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215802867/detail.aspx",
+      "image": "catalog_images/1215802867.webp"
+    },
+    {
+      "article": "851542457",
+      "title": "машинный телеграф титаник ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/851542457/detail.aspx",
+      "image": "catalog_images/851542457.webp"
+    },
+    {
+      "article": "1046564735",
+      "title": "спайк brawl stars игрушка золотой ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046564735/detail.aspx",
+      "image": "catalog_images/1046564735.webp"
+    },
+    {
+      "article": "1215793039",
+      "title": "meccha chameleon игрушка поза С ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215793039/detail.aspx",
+      "image": "catalog_images/1215793039.webp"
+    },
+    {
+      "article": "1229997154",
+      "title": "meccha chameleon игра фигурка Охотник ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1229997154/detail.aspx",
+      "image": "catalog_images/1229997154.webp"
+    },
+    {
+      "article": "1241395435",
+      "title": "верити игрушка minecraft thatmob ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1241395435/detail.aspx",
+      "image": "catalog_images/1241395435.webp"
+    },
+    {
+      "article": "529732926",
+      "title": "Укради браинрот админ лаки блок брейнрот ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/529732926/detail.aspx",
+      "image": "catalog_images/529732926.webp"
+    },
+    {
+      "article": "2505299079",
+      "title": "Технолайк фигурка Чёрная Кэт ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299079/detail.aspx",
+      "image": "catalog_images/2505299079.webp"
+    },
+    {
+      "article": "1046714118",
+      "title": "ядерная бомба игрушечная 3 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046714118/detail.aspx",
+      "image": "catalog_images/1046714118.webp"
+    },
+    {
+      "article": "2505299078",
+      "title": "Технолайк фигурка Роза ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299078/detail.aspx",
+      "image": "catalog_images/2505299078.webp"
+    },
+    {
+      "article": "2505299075",
+      "title": "Технолайк фигурка Лайк ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299075/detail.aspx",
+      "image": "catalog_images/2505299075.webp"
+    },
+    {
+      "article": "1046529294",
+      "title": "спайк brawl stars игрушка cкин ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046529294/detail.aspx",
+      "image": "catalog_images/1046529294.webp"
+    },
+    {
+      "article": "1433204948",
+      "title": "мм2 фигурка 3д elitey ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1433204948/detail.aspx",
+      "image": "catalog_images/1433204948.webp"
+    },
+    {
+      "article": "1215775559",
+      "title": "meccha chameleon игрушка поза звезда ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215775559/detail.aspx",
+      "image": "catalog_images/1215775559.webp"
+    },
+    {
+      "article": "1046283153",
+      "title": "История игрушек фигурки форки ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046283153/detail.aspx",
+      "image": "catalog_images/1046283153.webp"
+    },
+    {
+      "article": "1215795839",
+      "title": "meccha chameleon игрушка поза сидя ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215795839/detail.aspx",
+      "image": "catalog_images/1215795839.webp"
+    },
+    {
+      "article": "2466651613",
+      "title": "Герои энвелла фигурка Фил ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2466651613/detail.aspx",
+      "image": "catalog_images/2466651613.webp"
+    },
+    {
+      "article": "1334739927",
+      "title": "Фиrурка подвижная КРД Аказа t13 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1334739927/detail.aspx",
+      "image": "catalog_images/1334739927.webp"
+    },
+    {
+      "article": "574368253",
+      "title": "чаэс макет цветной ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/574368253/detail.aspx",
+      "image": "catalog_images/574368253.webp"
+    },
+    {
+      "article": "1271200513",
+      "title": "Больница для животных roblox компьютер ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1271200513/detail.aspx",
+      "image": "catalog_images/1271200513.webp"
+    },
+    {
+      "article": "562576061",
+      "title": "Игрушка укради браинрот сэмми ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/562576061/detail.aspx",
+      "image": "catalog_images/562576061.webp"
+    },
+    {
+      "article": "1215787403",
+      "title": "meccha chameleon игрушка поза лёжа ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215787403/detail.aspx",
+      "image": "catalog_images/1215787403.webp"
+    },
+    {
+      "article": "1261895344",
+      "title": "верити игрушка minecraft thatmob набор ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1261895344/detail.aspx",
+      "image": "catalog_images/1261895344.webp"
+    },
+    {
+      "article": "1271327948",
+      "title": "palworld Сехмет фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1271327948/detail.aspx",
+      "image": "catalog_images/1271327948.webp"
+    },
+    {
+      "article": "1724893423",
+      "title": "Фигурка Хазмат из игры Раст 2 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1724893423/detail.aspx",
+      "image": "catalog_images/1724893423.webp"
+    },
+    {
+      "article": "1268130568",
+      "title": "twixxel minecraft игрушка stalker ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1268130568/detail.aspx",
+      "image": "catalog_images/1268130568.webp"
+    },
+    {
+      "article": "773718050",
+      "title": "Мишка фредди маска ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/773718050/detail.aspx",
+      "image": "catalog_images/773718050.webp"
+    },
+    {
+      "article": "1290069952",
+      "title": "Stalzone фигурка подвижная ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1290069952/detail.aspx",
+      "image": "catalog_images/1290069952.webp"
+    },
+    {
+      "article": "732913797",
+      "title": "festive 67 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/732913797/detail.aspx",
+      "image": "catalog_images/732913797.webp"
+    },
+    {
+      "article": "2505299071",
+      "title": "Технолайк фигурка Аннет ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299071/detail.aspx",
+      "image": "catalog_images/2505299071.webp"
+    },
+    {
+      "article": "775643297",
+      "title": "Укради брейнрот фигурки чачечи ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/775643297/detail.aspx",
+      "image": "catalog_images/775643297.webp"
+    },
+    {
+      "article": "1244971273",
+      "title": "Больница для животных roblox пациент аномалия 4 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1244971273/detail.aspx",
+      "image": "catalog_images/1244971273.webp"
+    },
+    {
+      "article": "2351951879",
+      "title": "GTA 6 Люсия фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2351951879/detail.aspx",
+      "image": "catalog_images/2351951879.webp"
+    },
+    {
+      "article": "1290071228",
+      "title": "Джефф убийца фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1290071228/detail.aspx",
+      "image": "catalog_images/1290071228.webp"
+    },
+    {
+      "article": "2505299073",
+      "title": "Технолайк фигурка Дирексис ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299073/detail.aspx",
+      "image": "catalog_images/2505299073.webp"
+    },
+    {
+      "article": "825332403",
+      "title": "Фредди маска ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/825332403/detail.aspx",
+      "image": "catalog_images/825332403.webp"
+    },
+    {
+      "article": "1509042017",
+      "title": "Meccha Chameleon лампа-ночник ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1509042017/detail.aspx",
+      "image": "catalog_images/1509042017.webp"
+    },
+    {
+      "article": "775627130",
+      "title": "Укради брейнрот фигурки скибиди туалет ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/775627130/detail.aspx",
+      "image": "catalog_images/775627130.webp"
+    },
+    {
+      "article": "1442302502",
+      "title": "фигурки реанимал девушка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1442302502/detail.aspx",
+      "image": "catalog_images/1442302502.webp"
+    },
+    {
+      "article": "837889163",
+      "title": "Гугу Гага игрушка подвижная ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/837889163/detail.aspx",
+      "image": "catalog_images/837889163.webp"
+    },
+    {
+      "article": "539062235",
+      "title": "Игрушка Dragon Cannellonie укради браинрот ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/539062235/detail.aspx",
+      "image": "catalog_images/539062235.webp"
+    },
+    {
+      "article": "1046535528",
+      "title": "спайк brawl stars игрушка dark lord ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046535528/detail.aspx",
+      "image": "catalog_images/1046535528.webp"
+    },
+    {
+      "article": "2273134916",
+      "title": "Doors дорс roblox Альма игрушка подвижная ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2273134916/detail.aspx",
+      "image": "catalog_images/2273134916.webp"
+    },
+    {
+      "article": "1215790149",
+      "title": "meccha chameleon игрушка поза руки вверх ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1215790149/detail.aspx",
+      "image": "catalog_images/1215790149.webp"
+    },
+    {
+      "article": "699714497",
+      "title": "Очень странные дела векна ОСД ASDAMA",
+      "url": "https://www.wildberries.ru/catalog/699714497/detail.aspx",
+      "image": "catalog_images/699714497.webp"
+    },
+    {
+      "article": "1479304349",
+      "title": "Римуру темпест фигурка слайм ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1479304349/detail.aspx",
+      "image": "catalog_images/1479304349.webp"
+    },
+    {
+      "article": "2505299074",
+      "title": "Технолайк фигурка Конни ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299074/detail.aspx",
+      "image": "catalog_images/2505299074.webp"
+    },
+    {
+      "article": "1433218563",
+      "title": "мм2 фигурка 3д нож eyeball ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1433218563/detail.aspx",
+      "image": "catalog_images/1433218563.webp"
+    },
+    {
+      "article": "1268752736",
+      "title": "укради брейнрот roblox игрушка Pakrahmatmamat ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1268752736/detail.aspx",
+      "image": "catalog_images/1268752736.webp"
+    },
+    {
+      "article": "1433210070",
+      "title": "мм2 фигурка 3д skully ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1433210070/detail.aspx",
+      "image": "catalog_images/1433210070.webp"
+    },
+    {
+      "article": "1692586429",
+      "title": "больница для животных roblox антибиотик ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1692586429/detail.aspx",
+      "image": "catalog_images/1692586429.webp"
+    },
+    {
+      "article": "1483093100",
+      "title": "Токийский Гуль Канеки Кен фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1483093100/detail.aspx",
+      "image": "catalog_images/1483093100.webp"
+    },
+    {
+      "article": "1692630501",
+      "title": "больница для животных roblox кола ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1692630501/detail.aspx",
+      "image": "catalog_images/1692630501.webp"
+    },
+    {
+      "article": "397128462",
+      "title": "Раст оружие eoka пистолет rust ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/397128462/detail.aspx",
+      "image": "catalog_images/397128462.webp"
+    },
+    {
+      "article": "961350601",
+      "title": "Сиреноголовый игрушка подвижная siren head ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/961350601/detail.aspx",
+      "image": "catalog_images/961350601.webp"
+    },
+    {
+      "article": "1264551544",
+      "title": "Герои Энвелла Артём ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1264551544/detail.aspx",
+      "image": "catalog_images/1264551544.webp"
+    },
+    {
+      "article": "1334682510",
+      "title": "jjs roblox подвижная фигурка Сатору ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1334682510/detail.aspx",
+      "image": "catalog_images/1334682510.webp"
+    },
+    {
+      "article": "1334689303",
+      "title": "Сэмми roblox фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1334689303/detail.aspx",
+      "image": "catalog_images/1334689303.webp"
+    },
+    {
+      "article": "578634703",
+      "title": "Игрушка укради браинрот Ла вака сатурна сатурнита ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/578634703/detail.aspx",
+      "image": "catalog_images/578634703.webp"
+    },
+    {
+      "article": "1509182800",
+      "title": "Адопт ми Roblox Ледяной дракон фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1509182800/detail.aspx",
+      "image": "catalog_images/1509182800.webp"
+    },
+    {
+      "article": "918552004",
+      "title": "Технолайк фигурки бан ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/918552004/detail.aspx",
+      "image": "catalog_images/918552004.webp"
+    },
+    {
+      "article": "2316663252",
+      "title": "Подставка для телефона современная интерьерная 1 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2316663252/detail.aspx",
+      "image": "catalog_images/2316663252.webp"
+    },
+    {
+      "article": "1046555834",
+      "title": "спайк brawl stars игрушка бутылка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046555834/detail.aspx",
+      "image": "catalog_images/1046555834.webp"
+    },
+    {
+      "article": "988272582",
+      "title": "ырка монстр костюм ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/988272582/detail.aspx",
+      "image": "catalog_images/988272582.webp"
+    },
+    {
+      "article": "1509129142",
+      "title": "Железный человек сердце тони старка фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1509129142/detail.aspx",
+      "image": "catalog_images/1509129142.webp"
+    },
+    {
+      "article": "2525083938",
+      "title": "евангелион фигурка Ева-01 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2525083938/detail.aspx",
+      "image": "catalog_images/2525083938.webp"
+    },
+    {
+      "article": "1244978400",
+      "title": "Больница для животных roblox слизь игрушка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1244978400/detail.aspx",
+      "image": "catalog_images/1244978400.webp"
+    },
+    {
+      "article": "1244975092",
+      "title": "Больница для животных roblox пациент аномалия 6 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1244975092/detail.aspx",
+      "image": "catalog_images/1244975092.webp"
+    },
+    {
+      "article": "1331872596",
+      "title": "история игрушек 3д фигурка инопланетянин ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1331872596/detail.aspx",
+      "image": "catalog_images/1331872596.webp"
+    },
+    {
+      "article": "783582424",
+      "title": "игрушка роблокс roblox Укради брейнрот Мяу гатито ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/783582424/detail.aspx",
+      "image": "catalog_images/783582424.webp"
+    },
+    {
+      "article": "1933268278",
+      "title": "укради яйцо roblox Nightflame ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1933268278/detail.aspx",
+      "image": "catalog_images/1933268278.webp"
+    },
+    {
+      "article": "785917242",
+      "title": "спрингтрап игрушка фнаф фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/785917242/detail.aspx",
+      "image": "catalog_images/785917242.webp"
+    },
+    {
+      "article": "578485649",
+      "title": "очень странные дела демогоргон игрушка ОСД ASDAMA",
+      "url": "https://www.wildberries.ru/catalog/578485649/detail.aspx",
+      "image": "catalog_images/578485649.webp"
+    },
+    {
+      "article": "983103493",
+      "title": "Сиреноголовый игрушка подвижная siren head 9 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/983103493/detail.aspx",
+      "image": "catalog_images/983103493.webp"
+    },
+    {
+      "article": "2280084529",
+      "title": "gta 6 фигурка 3д девушка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2280084529/detail.aspx",
+      "image": "catalog_images/2280084529.webp"
+    },
+    {
+      "article": "578631140",
+      "title": "job job job sahur укради браинрот ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/578631140/detail.aspx",
+      "image": "catalog_images/578631140.webp"
+    },
+    {
+      "article": "1271309635",
+      "title": "доллар для банковской карты ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1271309635/detail.aspx",
+      "image": "catalog_images/1271309635.webp"
+    },
+    {
+      "article": "2525891822",
+      "title": "отель хазбин фигурка Адам ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2525891822/detail.aspx",
+      "image": "catalog_images/2525891822.webp"
+    },
+    {
+      "article": "1046712228",
+      "title": "ядерная бомба игрушечная 2 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046712228/detail.aspx",
+      "image": "catalog_images/1046712228.webp"
+    },
+    {
+      "article": "801614718",
+      "title": "Игрушка укради браинрот триколини ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/801614718/detail.aspx",
+      "image": "catalog_images/801614718.webp"
+    },
+    {
+      "article": "1433216378",
+      "title": "мм2 фигурка 3д нож ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1433216378/detail.aspx",
+      "image": "catalog_images/1433216378.webp"
+    },
+    {
+      "article": "1447885861",
+      "title": "И так сойдёт фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1447885861/detail.aspx",
+      "image": "catalog_images/1447885861.webp"
+    },
+    {
+      "article": "1692712393",
+      "title": "больница для животных roblox потолочный монстр ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1692712393/detail.aspx",
+      "image": "catalog_images/1692712393.webp"
+    },
+    {
+      "article": "2237143706",
+      "title": "Ян клуб романтики фигурка 3д ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2237143706/detail.aspx",
+      "image": "catalog_images/2237143706.webp"
+    },
+    {
+      "article": "1244736357",
+      "title": "Пабг pubg фигурка 3д ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1244736357/detail.aspx",
+      "image": "catalog_images/1244736357.webp"
+    },
+    {
+      "article": "1268170135",
+      "title": "the butchery roblox уильям ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1268170135/detail.aspx",
+      "image": "catalog_images/1268170135.webp"
+    },
+    {
+      "article": "2505298466",
+      "title": "бродячие псы фигурка Сигма ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505298466/detail.aspx",
+      "image": "catalog_images/2505298466.webp"
+    },
+    {
+      "article": "971962951",
+      "title": "Фигурка игрушка Котость ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/971962951/detail.aspx",
+      "image": "catalog_images/971962951.webp"
+    },
+    {
+      "article": "1535878912",
+      "title": "Зелёный гоблин игрушка подвижная ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1535878912/detail.aspx",
+      "image": "catalog_images/1535878912.webp"
+    },
+    {
+      "article": "2448288074",
+      "title": "Токийские мстители фигурка Сенджу ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2448288074/detail.aspx",
+      "image": "catalog_images/2448288074.webp"
+    },
+    {
+      "article": "803874991",
+      "title": "самолет пожиратель ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/803874991/detail.aspx",
+      "image": "catalog_images/803874991.webp"
+    },
+    {
+      "article": "2448288070",
+      "title": "Токийские мстители фигурка Баджи ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2448288070/detail.aspx",
+      "image": "catalog_images/2448288070.webp"
+    },
+    {
+      "article": "2525083941",
+      "title": "евангелион фигурка Мисато Кацураги ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2525083941/detail.aspx",
+      "image": "catalog_images/2525083941.webp"
+    },
+    {
+      "article": "1221128987",
+      "title": "Компот minecraft старый скин ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1221128987/detail.aspx",
+      "image": "catalog_images/1221128987.webp"
+    },
+    {
+      "article": "1433180517",
+      "title": "больница для животных roblox хазмат ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1433180517/detail.aspx",
+      "image": "catalog_images/1433180517.webp"
+    },
+    {
+      "article": "1046272852",
+      "title": "Вуди история игрушек ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046272852/detail.aspx",
+      "image": "catalog_images/1046272852.webp"
+    },
+    {
+      "article": "2505299077",
+      "title": "Технолайк фигурка Мегакрыл ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299077/detail.aspx",
+      "image": "catalog_images/2505299077.webp"
+    },
+    {
+      "article": "867345064",
+      "title": "Scp 3008 игрушка Scp foundation ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/867345064/detail.aspx",
+      "image": "catalog_images/867345064.webp"
+    },
+    {
+      "article": "2505299072",
+      "title": "Технолайк фигурка Вики ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2505299072/detail.aspx",
+      "image": "catalog_images/2505299072.webp"
+    },
+    {
+      "article": "2363930442",
+      "title": "Дроны убийцы фигурка Ви ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2363930442/detail.aspx",
+      "image": "catalog_images/2363930442.webp"
+    },
+    {
+      "article": "553807861",
+      "title": "Игрушка steal a brainrot 67 ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/553807861/detail.aspx",
+      "image": "catalog_images/553807861.webp"
+    },
+    {
+      "article": "2280031362",
+      "title": "сумерки 3д фигурки эдвард ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2280031362/detail.aspx",
+      "image": "catalog_images/2280031362.webp"
+    },
+    {
+      "article": "1268747842",
+      "title": "укради брейнрот roblox игрушка bannanito ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1268747842/detail.aspx",
+      "image": "catalog_images/1268747842.webp"
+    },
+    {
+      "article": "1331959032",
+      "title": "эдисон перец minecraft игрушка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1331959032/detail.aspx",
+      "image": "catalog_images/1331959032.webp"
+    },
+    {
+      "article": "1970211205",
+      "title": "владус minecraft 3д игрушка челюсть ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1970211205/detail.aspx",
+      "image": "catalog_images/1970211205.webp"
+    },
+    {
+      "article": "2448288075",
+      "title": "Токийские мстители фигурка Такемичи ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2448288075/detail.aspx",
+      "image": "catalog_images/2448288075.webp"
+    },
+    {
+      "article": "1025967784",
+      "title": "компот minecraft старый скин ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1025967784/detail.aspx",
+      "image": "catalog_images/1025967784.webp"
+    },
+    {
+      "article": "2448275713",
+      "title": "Джоджо фигурка Дио ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/2448275713/detail.aspx",
+      "image": "catalog_images/2448275713.webp"
+    },
+    {
+      "article": "1046578222",
+      "title": "спайк brawl stars игрушка сакура ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1046578222/detail.aspx",
+      "image": "catalog_images/1046578222.webp"
+    },
+    {
+      "article": "1469602634",
+      "title": "Кайдзю номер 8 фигурка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1469602634/detail.aspx",
+      "image": "catalog_images/1469602634.webp"
+    },
+    {
+      "article": "951413768",
+      "title": "укради брейнрот noo my heart ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/951413768/detail.aspx",
+      "image": "catalog_images/951413768.webp"
+    },
+    {
+      "article": "1297673999",
+      "title": "крестоносец minecraft игрушка 3д ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1297673999/detail.aspx",
+      "image": "catalog_images/1297673999.webp"
+    },
+    {
+      "article": "1110127116",
+      "title": "стар нова brawl stars игрушка ASDAMA 3D",
+      "url": "https://www.wildberries.ru/catalog/1110127116/detail.aspx",
+      "image": "catalog_images/1110127116.webp"
+    }
+  ]
+}

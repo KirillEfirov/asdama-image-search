@@ -1,0 +1,11 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+
+# Generated: python scripts/build_index.py
+data/embeddings.npy
+data/patch_colors.npy
+data/embedding_metadata.json
+
+# Generated: python scripts/create_diagnostic_report.py
+diagnostic_report.html
