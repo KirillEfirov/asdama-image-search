@@ -3,9 +3,10 @@
 Upload a photo of an ASDAMA toy and find out whether it is in a catalog of 115
 products from Wildberries.
 
-![Search result: the uploaded photo next to the catalog photo](docs/screenshot.png)
+![Search result: a customer photo next to the catalog photo it was matched to](docs/screenshot.png)
 
-*The photo in this example is a shop photo. Real photos usually score lower.*
+*The search photo (left) comes from a customer review. It is not in the catalog:
+the toy is matched to a different picture, the shop photo on the right.*
 
 The application gives one of three answers:
 
