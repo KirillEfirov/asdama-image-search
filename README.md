@@ -83,13 +83,25 @@ The GPU is used when available. Set `ASDAMA_DEVICE=cpu` to force the CPU.
 | `data/test_images/` | 51 customer review photos: 32 of catalog products, 19 of absent ones |
 | `data/demo_photos/` | Example photos shown in the interface |
 | `data/test_results.csv` | Latest evaluation, one row per image; `failed` marks problem cases |
-| `data/baseline/` | Index and results of the first version (CLS embedding) |
-| `data/catalog.before_gallery.json` | Catalog before gallery paths were added |
+| `data/candidates.csv`, `data/selected_products.csv` | All collected products and the 115 chosen ones |
 
 Review photos are never indexed: `build_index.py` accepts only paths under
-`catalog_images/`. If `download_catalog.py` is rerun, it recreates `catalog.json`
-without gallery photos; add them with
-`python scripts/download_gallery.py --update-catalog`.
+`catalog_images/`.
+
+### Changing the catalog
+
+The catalog is ready to use. To collect a new one, install the browser once with
+`playwright install chromium` and run:
+
+```bash
+python scripts/collect_candidates.py                 # data/candidates.csv
+python scripts/create_selection_page.py              # page for choosing products
+python scripts/download_catalog.py                   # data/catalog.json and covers
+python scripts/download_gallery.py --update-catalog  # gallery photos
+python scripts/build_index.py
+```
+
+On the selection page, export the chosen products to `data/selected_products.csv`.
 
 ## Algorithm
 

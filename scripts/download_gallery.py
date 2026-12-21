@@ -12,7 +12,6 @@ would make every product match every other one, so they are not downloaded.
 
 import argparse
 import json
-import shutil
 import sys
 import time
 import urllib.error
@@ -24,7 +23,6 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 CATALOG_PATH = DATA_DIR / "catalog.json"
-BACKUP_PATH = DATA_DIR / "catalog.before_gallery.json"
 GALLERY_DIR = DATA_DIR / "catalog_images" / "gallery"
 
 HEADERS = {
@@ -101,12 +99,10 @@ def main():
     print(f"\nGallery photos: {total}, failed products: {failures}")
 
     if args.update_catalog:
-        if not BACKUP_PATH.exists():
-            shutil.copy2(CATALOG_PATH, BACKUP_PATH)
         CATALOG_PATH.write_text(
             json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
         )
-        print(f"Updated {CATALOG_PATH} (original kept in {BACKUP_PATH.name})")
+        print(f"Updated {CATALOG_PATH}")
 
     return 1 if failures else 0
 
